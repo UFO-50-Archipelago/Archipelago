@@ -13,7 +13,8 @@ If this is not on a web page, the above link will not work. Instead, you will ne
 This will bring you to your `templates` folder, where you can find a UFO 50 template yaml.
 
 ## Which games have been implemented so far?
-Barbuta, Night Manor, Porgy, Vainger, Party House, Grimstone, Divers, and Golfaria.
+Barbuta, Golfaria, Porgy, Divers, Vainger, Grimstone, Night Manor, and Cyber Owls.
+Party House has a more minor implementation, and counts as an implemented game.
 
 ## Can I pick and choose which games I play?
 Yes. You can also choose which games you need to beat to reach your goal and which games you need to cherry.
