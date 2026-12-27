@@ -32,7 +32,7 @@ location_table: dict[str, LocationInfo] = {
     "Bandit Hideout Mine Entrance Chest": LocationInfo(34, "Pasaje"),
     "Bandit Hideout Mine Center Chest 1": LocationInfo(35, "Pasaje"),
     "Bandit Hideout Mine Center Chest 2": LocationInfo(36, "Pasaje"),
-    "Bandit Hideout Coffee Pot": LocationInfo(37, "Heston"),
+    "Bandit Hideout Coffee Pot": LocationInfo(37, "Auster"),
     "El Pasaje Mine West Chest": LocationInfo(40, "Pasaje"),
     "El Pasaje Mine Center Chest": LocationInfo(41, "Pasaje"),
     "El Pasaje Mine North Chest": LocationInfo(42, "Pasaje"),
